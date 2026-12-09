@@ -1,0 +1,9 @@
+*.exe
+*.obj
+*.o
+*.out
+student.txt
+teacher.txt
+temp.txt
+product-total
+ascii-example
